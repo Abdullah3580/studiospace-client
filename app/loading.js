@@ -1,0 +1,1 @@
+export default function Loading(){return <div className="grid place-items-center py-32"><div className="w-12 h-12 rounded-full border-4 animate-spin" style={{borderColor:"var(--line)",borderTopColor:"var(--accent)"}}/></div>;}
