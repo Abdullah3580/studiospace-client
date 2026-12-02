@@ -1,7 +1,9 @@
 # 🎬 StudioSpace
 
 Peer-to-peer marketplace for booking creative studios by the hour.
-**Live site:** your-live-link-here
+
+**Live site:** live-link-here
+**Server repository:** https://github.com/Abdullah3580/studiospace-server
 
 ## Features
 - Home with auto-playing hero slider, featured studios (MongoDB `.limit(6)`) and category shortcuts
@@ -21,15 +23,3 @@ Next.js (App Router), Tailwind CSS, BetterAuth, MongoDB, Express.js, JWT, react-
 ## Examiner test credentials
 - Email: examiner@example.com
 - Password: Examiner123
-
-## Getting Started
-
-1. Run `npm install`
-2. Copy `.env.example` to `.env` and fill in the values
-3. Run `npm start`
-
-## Environment Variables
-- MONGODB_URI
-- JWT_SECRET
-- CLIENT_URL
-- PORT
